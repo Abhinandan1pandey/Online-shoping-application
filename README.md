@@ -32,3 +32,31 @@ to carts, and make secure online payments.
 
 ## Project Status
 Initial development phase.
+
+
+
+
+## User Registration Module
+
+The User Registration Module allows new users
+to create accounts in the Online Shopping
+Application.
+
+### Features
+
+1. User Name Registration
+2. Email Address Validation
+3. Password Creation
+4. Confirm Password
+5. Secure User Authentication
+6. Login and Logout Functionality
+7. User Profile Creation
+
+### Registration Process
+
+1. User opens the registration page.
+2. User enters name, email and password.
+3. System validates the information.
+4. Account is successfully created.
+5. User can log in to the application.    
+
